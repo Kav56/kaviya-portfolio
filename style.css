@@ -1,0 +1,197 @@
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f3e8ff;  
+    color: #222;
+    text-align: center;
+}
+
+
+.nav-title {
+    font-size: 32px;
+    font-weight: bold;
+    padding: 20px 0;
+    color: #4c320ddd; 
+}
+
+
+nav {
+    background-color: #7a4c0fb0;
+    padding: 10px 0;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: rgba(243, 255, 6, 0.905);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #fff;
+}
+
+section {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.cert-badge {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    object-fit:cover;
+    box-shadow: 2 2px 8px rgba(0,0,0,0.2);
+}
+.achievement-card {
+    background-color: #ffd9a6bb;
+    width: 80%;
+    max-width: 600px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    overflow: hidden;  /* Important to keep image inside */
+}
+
+
+
+.cert-badge:hover {
+    transform: scale(1.05);
+}
+
+
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+
+p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+
+ul, ol {
+    text-align: left;
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+.project-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #ffe6f0;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+form {
+    display: inline-block;
+    text-align: left;
+    margin-top: 20px;
+}
+
+input, textarea {
+    width: 300px;
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #999;
+}
+
+
+button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+
+footer {
+    background-color: #1f1f1f;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+
+section img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #333;
+    margin: 20px auto;
+    display: block;
+}
+
+.cta-box {
+    background-color: #ffe6f0;
+    padding: 20px;
+    margin: 40px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    font-size: 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.hire-me-btn {
+    background-color: #e84393;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hire-me-btn:hover {
+    background-color: #d6306b;
+}
+
+
+
+@media (max-width: 600px) {
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .project-card {
+        width: 90%;
+    }
+
+    input, textarea {
+        width: 90%;
+    }
+}
